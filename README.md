@@ -34,12 +34,16 @@
 
 <br>
 
+<!-- RECENT-REPOS:START -->
 <p align="center">
   <samp>
     now building ·
-    <a href="https://github.com/4l3j0Ok/projects-api">projects-api</a> ·
-    <a href="https://github.com/4l3j0Ok/my-links-web">my-links-web</a> ·
-    <a href="https://github.com/4l3j0Ok/torneo-bt3">torneo-bt3</a> ·
-    <a href="https://github.com/4l3j0Ok/ghostty-smooth-cursor">ghostty-smooth-cursor</a>
+    <a href="https://github.com/4l3j0Ok/bt3-tournament-maker">bt3-tournament-maker</a> ·
+    <a href="https://github.com/4l3j0Ok/alejoide-infra">alejoide-infra</a> ·
+    <a href="https://github.com/4l3j0Ok/nivel-20-sheet-generator">nivel-20-sheet-generator</a> ·
+    <a href="https://github.com/4l3j0Ok/my-links-web">my-links-web</a>
   </samp>
 </p>
+<!-- RECENT-REPOS:END -->
+
+<samp><sub>esta lista se regenera sola todos los días con la API de GitHub (ver <code>scripts/update-recent-repos.py</code> + <code>.github/workflows/update-recent-repos.yml</code>)</sub></samp>
