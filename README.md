@@ -45,5 +45,3 @@
   </samp>
 </p>
 <!-- RECENT-REPOS:END -->
-
-<samp><sub>esta lista se regenera sola todos los días con la API de GitHub (ver <code>scripts/update-recent-repos.py</code> + <code>.github/workflows/update-recent-repos.yml</code>)</sub></samp>
