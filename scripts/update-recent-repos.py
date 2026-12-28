@@ -11,6 +11,7 @@ correr a mano:
     python3 scripts/update-recent-repos.py
 """
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -26,13 +27,15 @@ END = "<!-- RECENT-REPOS:END -->"
 
 def fetch_repos():
     url = f"https://api.github.com/users/{USERNAME}/repos?sort=pushed&per_page=30"
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": f"{USERNAME}-readme-bot",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": f"{USERNAME}-readme-bot",
+    }
+    # Sin token el límite es por IP, y los runners de Actions comparten IPs.
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.load(resp)
 
